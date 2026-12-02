@@ -157,40 +157,6 @@ Vous allez en premier lieu faire tous les niveaux de difficulté donnés. Normal
 
 Si vous avez des questions, demandez à l'intervenant, bien entendu :)
 
-## Partie 3 : Toujours plus loin
-
-Si vous avez tout fini et que vous voulez vous entraîner en situation réelle, vous pouvez forker ce repo.
-Cliquez sur ce lien : [Repo pour s'entraîner](https://github.com/Steci/Git-Introduction-Repository-Testing)
-
-Vous allez forker le repo que nous vous avons préparé afin de tester en situation réelle sans abîmer vos repos actuels.
-
-Tout d'abord, cliquez sur le bouton "Fork".
-
-![](images/fork_a_repository_1.png)
-
-
-Ensuite, créez le fork en choisissant un "owner" (vous-même : normalement, c'est votre pseudo GitHub avec votre image de profil si vous en avez une).
-Attention à bien décocher la dernière case ("Copy the `main` branch only") comme sur l'exemple, sinon vous n'aurez pas toutes les branches nécessaires aux exercices !
-
-![](images/fork_a_repository_2.png)
-
-Enfin, clonez le fork que vous avez créé sur votre machine : c'est sur lui que vous ferez la suite des exercices !
-
-
-Dans ce repo, j'ai déjà simulé un espace de travail avec des features à merger, rebaser et même de quoi revert des commits.
-
-**Exercice 1 :**
-Regardez les branches de ce repo. J'aimerais trouver la branche qui corrige le bug : actuellement, le projet ne compile pas à cause d'un oubli.
-
-**Exercice 2 :**
-Fusionnez la branche qui corrige le bug dans `main` ! Puis pushez `main` sur le repo.
-
-**Exercice 3 :**
-Il semble que le fix avait un commit en trop qui ne devrait pas être là, trouvez lequel et revenez en arrière afin que le projet fonctionne.
-
-**Exercice 4 :**
-J'ai fait une feature pour avoir des power-ups ! Ajoutez-la à `main` sans abîmer le projet. Le projet doit bien contenir toutes les features.
-
 ## Vous avez tout fini et tout compris ?!
 Sachez que vous n'avez découvert que 10 % de Git... ! Il y a encore beaucoup à apprendre.
 
@@ -198,8 +164,8 @@ Par exemple, si vous voulez ajouter seulement certaines modifications d'un fichi
 
 Et il y a bien d'autres commandes ! À vous de les découvrir :)
 
-Je vous laisse avec ce site : [https://learngitbranching.js.org/](https://learngitbranching.js.org/), qui vous apprendra encore mieux à utiliser les branches Git.
+Je vous laisse avec ce site : [https://learngitbranching.js.org/](https://learngitbranching.js.org/), qui vous apprendra encore mieux à utiliser les branches Git. Mais vous avez bien plus à découvrir. Soyez curieux ! :D
 
 ## Auteur(s)
-| [<img src="https://github.com/Steci.png?size=85" width=85><br><sub>Léa Guillemard</sub>](https://github.com/EdenComp)
+| [<img src="https://github.com/Steci.png?size=85" width=85><br><sub>Léa Guillemard</sub>](https://github.com/Steci)
 | :---:
